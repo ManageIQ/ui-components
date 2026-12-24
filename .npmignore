@@ -46,6 +46,7 @@ coverage
 .dockerignore
 .editorconfig
 .eslintrc.json
+.eslintrc.ts.json
 .gitattributes
 .gitignore
 .whitesource

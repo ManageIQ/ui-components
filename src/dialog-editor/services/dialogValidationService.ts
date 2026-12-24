@@ -78,7 +78,7 @@ export default class DialogValidationService {
       });
     }
     return validation.status;
-  })
+  }) // eslint-disable-line semi
 
   public validateDialog(dialog, local = false) {
     const label = dialog.label ? sprintf(__('Dialog %s'), dialog.label) : __('Unnamed Dialog');

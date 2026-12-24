@@ -46,6 +46,7 @@ coverage
 .dockerignore
 .editorconfig
 .eslintrc.json
+.eslintrc.ts.json
 .gitattributes
 .gitignore
 .whitesource
@@ -57,7 +58,6 @@ karma.conf.js
 Rakefile
 renovate.json
 tsconfig.json
-tslint.json
 jsdoc-conf.json
 
 # Build scripts

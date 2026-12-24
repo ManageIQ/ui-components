@@ -1,0 +1,33 @@
+{
+  "root": true,
+  "parser": "@typescript-eslint/parser",
+  "parserOptions": {
+    "ecmaVersion": 2017,
+    "sourceType": "module"
+  },
+  "plugins": ["@typescript-eslint"],
+  "rules": {
+    "curly": ["error", "all"],
+    "eol-last": "error",
+    "eqeqeq": ["error", "smart"],
+    "guard-for-in": "error",
+    "no-tabs": "error",
+    "no-caller": "error",
+    "no-bitwise": "error",
+    "no-multiple-empty-lines": ["error", {"max": 1}],
+    "no-restricted-properties": ["error", {"object": "console", "property": "trace"}],
+    "no-new-wrappers": "error",
+    "no-empty": "error",
+    "no-eval": "error",
+    "no-redeclare": "off",
+    "@typescript-eslint/no-redeclare": "error",
+    "no-fallthrough": "error",
+    "no-trailing-spaces": "error",
+    "no-var": "error",
+    "brace-style": ["error", "1tbs", {"allowSingleLine": true}],
+    "quotes": ["error", "single", {"avoidEscape": true, "allowTemplateLiterals": true}],
+    "radix": "error",
+    "semi": ["error", "always"],
+    "@typescript-eslint/explicit-member-accessibility": ["error", {"overrides": {"constructors": "off"}}]
+  }
+}

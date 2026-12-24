@@ -79,13 +79,6 @@ yarn run build-dev
 yarn run test
 ```
 
-Before submitting code, run the following command to format the code according to the tslint rules:
-```
-tsmft -r
-```
-
-This formats the code according to the tslint rules.
-
 #### Documentation
 
 If you want to see documentation for each component, controller, filter, etc. run

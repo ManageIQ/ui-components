@@ -4,7 +4,6 @@ const path = require('path');
 const settings = require('./application-settings.js');
 const CopyWebpackPlugin = require('copy-webpack-plugin');
 const MiniCssExtractPlugin = require('mini-css-extract-plugin');
-const HtmlWebpackPlugin = require('html-webpack-plugin');
 
 module.exports = () => {
   const appEntry = {
@@ -24,12 +23,8 @@ module.exports = () => {
       patterns: [
         {from: path.join(__dirname, '/demo/data'), to: 'data'},
         {from: path.join(__dirname, '/demo/assets'), to: 'assets'},
+        {from: path.join(__dirname, '/demo/index.html'), to: 'index.html'},
       ],
-    }),
-    new HtmlWebpackPlugin({
-      title: 'ManageIQ Common Components',
-      template: 'demo/template-index.ejs',
-      inject: 'body',
     }),
     new MiniCssExtractPlugin({
       filename: settings.stylesheetPath,
